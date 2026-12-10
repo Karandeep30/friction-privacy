@@ -12,6 +12,7 @@
   h1, h2 { font-family:ui-serif, "New York", Georgia, serif; line-height:1.2; }
   h1 { font-size:34px; margin:0 0 6px; }
   h2 { font-size:22px; margin:36px 0 8px; }
+  h3 { font-size:18px; margin:24px 0 6px; }
   .meta { color:var(--muted); margin:0 0 28px; }
   a { color:var(--accent); }
   a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
@@ -21,9 +22,9 @@
 <body>
 <main>
 <h1>Friction Privacy Policy</h1>
-<p class="meta">Effective 20 November 2026. Applies to Friction (listed on the App Store as Social Breaker: Scroll Pause) for iPhone.</p>
+<p class="meta">Effective 10 December 2026 (previous version 20 November 2026). Applies to Friction (listed on the App Store as Social Breaker: Scroll Pause) for iPhone.</p>
 
-<p>Friction adds a short pause before you open Instagram. It is built to work entirely on your iPhone. <strong>Friction does not collect, sell, share or transmit any personal data.</strong> There are no accounts, no analytics, no advertising and no tracking, and the app makes no network connections of its own.</p>
+<p>Friction adds a short pause before you open Instagram. It is built to work entirely on your iPhone. <strong>Friction does not collect, sell or share any personal data, and the developer receives none.</strong> There are no Friction accounts, no analytics, no advertising and no tracking. Unless you turn on the optional Calm Feed, the app makes no network connections of its own.</p>
 
 <h2>What stays on your iPhone</h2>
 <p>To work, Friction saves a small amount of information in its own storage on your device:</p>
@@ -31,7 +32,8 @@
   <li>Today's counters: how many challenges you started, completed and missed, and how many minutes you unlocked. These reset each day.</li>
   <li>Your current unlocked session: when it started, when it ends, the length you chose, and the optional reason you picked (for example "Reply to someone").</li>
   <li>Your preferred session length and whether protection is turned on.</li>
-  <li>The app you chose to block, stored as an opaque token from Apple's Screen Time. Apple keeps app names private, so Friction cannot see which app the token refers to.</li>
+  <li>If you use the Calm Feed: whether it is on, any pending turn-off time, and your filter choices (hide Reels, hide suggested posts).</li>
+<li>The app you chose to block, stored as an opaque token from Apple's Screen Time. Apple keeps app names private, so Friction cannot see which app the token refers to.</li>
 </ul>
 <p>This information never leaves your device through Friction. It may be included in your own iCloud or computer backup, as with any app's data. Deleting Friction removes it.</p>
 
@@ -44,11 +46,35 @@
 <h2>Shortcuts and Siri</h2>
 <p>Friction offers Shortcuts actions that check whether Instagram needs unlocking and open a challenge. They read only the on-device information described above.</p>
 
+<h2>Calm Feed (optional, off by default)</h2>
+<p>The Calm Feed is an experimental feature you can turn on in Protection. When it is on, Friction shows Instagram's website inside the app, limited to Messages and your Following feed, with Reels and suggested posts hidden by default. Friction is not affiliated with Instagram or Meta.</p>
+
+<h3>What happens on your iPhone</h3>
+<p>Friction adds a small script to the Instagram pages it shows. The script runs only on your iPhone. To decide what to hide, it:</p>
+<ul>
+<li>looks at how the page is built (its sections, buttons and the addresses that links point to), to find Reels, Explore and suggested-content areas;</li>
+<li>goes through the text shown on the page, which can include posts and messages, and compares short pieces of it with a few fixed phrases such as "Suggested for you" or Instagram's "this page isn't available" message;</li>
+<li>notes which video is playing, so it can pause videos in hidden areas and stop Instagram's viewer from moving on to suggested Reels.</li>
+</ul>
+<p>The script hides those areas and pauses videos. It passes the app only what it needs to decide what to show: counts of hidden items, the address of the Instagram page that is open (for example, that you are in Messages), and the address of a Reel someone shared with you so it can be opened on its own. This stays in the app's memory while the Calm Feed is open. Friction does not save it, does not send it anywhere, and does not copy the text, photos or videos it looks at.</p>
+<p>Friction also stores your Calm Feed settings on your iPhone, as listed above.</p>
+
+<h3>What Instagram receives</h3>
+<p>You sign in on Instagram's own page, and your password goes directly to Instagram; Friction does not see or store it. The pages come straight from Instagram (Meta), and some sign-in steps may use Facebook or Meta pages. These services receive what any web browser sends, such as your IP address, device and browser type, and your activity on their sites, including the messages you send. Instagram's sign-in cookies are kept in the app's web storage on your iPhone, like a browser keeps them. Friction does not read, copy or send these cookies. "Sign out of Instagram in Friction" removes them. Instagram's privacy policy covers what Instagram does with this information.</p>
+
+<h3>What the developer receives</h3>
+<p>Nothing. Friction sends the developer no information from the Calm Feed: no account details, messages, browsing activity, usage figures or identifiers.</p>
+
+<h3>The remote off switch and hosting logs</h3>
+<p>So that the Calm Feed can be paused quickly if it stops working properly, Friction may download a small settings file, at most once every six hours and only while the Calm Feed is on. The file is hosted on GitHub Pages, the same service that hosts this page. The request carries only what any app request carries (the app's name and version and the iOS version), and no account, identifier or cookie. A failed check also waits six hours before the next try. Like any web request, it shows your IP address to the host. GitHub says it logs the IP addresses of GitHub Pages visitors and stores them for security purposes. The developer does not request, receive or use these logs.</p>
+
+<p>Turning the Calm Feed off stops the script and the settings check. Instagram's cookies stay until you sign out of Instagram in Friction or delete the app.</p>
+
 <h2>Opening Instagram</h2>
-<p>When you choose to open Instagram, Friction asks iOS to open the Instagram app. Friction sends Instagram no information. Your use of Instagram is covered by Instagram's own privacy policy.</p>
+<p>When you choose to open the Instagram app, Friction asks iOS to open it. Friction sends Instagram no information. Your use of Instagram is covered by Instagram's own privacy policy.</p>
 
 <h2>Children</h2>
-<p>Friction does not knowingly collect information from anyone, including children, because it collects no personal data at all.</p>
+<p>Friction does not knowingly collect information from anyone, including children, because it collects no personal data at all. The Calm Feed shows Instagram, which requires its users to be at least 13.</p>
 
 <h2>Changes</h2>
 <p>If Friction's handling of information ever changes, this page will be updated with a new effective date before the change takes effect.</p>
